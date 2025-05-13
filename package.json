@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "npx prisma generate && next build",
-    "start": "cross-env NODE_ENV=production node server.js",
+    "dev": "node init && next dev",
+    "build": "node init && npx prisma generate && next build",
+    "start": "node init && cross-env NODE_ENV=production node server.js",
     "lint": "next lint"
   },
   "dependencies": {
